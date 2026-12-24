@@ -2,7 +2,7 @@
 
 Data Scientist with a background in fintech, currently pursuing an M.Sc. in Applied Data Science at Frankfurt School of Finance & Management.
 
-![Research interests: AI safety, language model behaviour, interpretability and open-weight LLMs.](./research.svg)
+<img src="./research.svg" width="780" alt="Research interests: AI safety · Language model behaviour · Interpretability · Open-weight LLMs">
 
 Open to research collaborations and discussions on responsible AI.
 
