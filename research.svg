@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="143" height="20">
-  <text x="0" y="15" font-family="Arial, sans-serif"
-        font-size="16" font-weight="600"
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="18" viewBox="0 0 144 18">
+  <text x="0" y="13"
+        font-family="Arial, sans-serif"
+        font-size="15"
+        font-weight="600"
         fill="#C4B9E3">Research interests:</text>
 </svg>
