@@ -2,8 +2,8 @@
 
 Data Scientist with a background in fintech, currently pursuing an M.Sc. in Applied Data Science at Frankfurt School of Finance & Management.
 
-<img src="./research.svg" height="20" align="middle" alt="Research interests:"> AI safety, language model behaviour, interpretability and open-weight LLMs.
+![Research interests: AI safety, language model behaviour, interpretability and open-weight LLMs.](./research.svg)
 
 Open to research collaborations and discussions on responsible AI.
 
-[![Let's Connect](https://img.shields.io/badge/Let's%20Connect-514675?style=flat)](mailto:shravani._@outlook.com)
+[![Let's Connect](https://img.shields.io/badge/Let's%20Connect-C4B9E3?style=flat)](mailto:shravani._@outlook.com)
