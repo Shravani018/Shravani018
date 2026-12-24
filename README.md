@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="25" align="middle"> &nbsp;<img src="./header.svg" width="250" align="middle" alt="Hi, I'm Shravani">
+<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="25" align="middle"> <img src="./header.svg" width="250" align="middle" alt="Hi, I'm Shravani">
 
 Data Scientist with a background in fintech, currently pursuing an M.Sc. in Applied Data Science at Frankfurt School of Finance & Management.
 
