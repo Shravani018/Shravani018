@@ -10,5 +10,5 @@ Open to research collaborations and discussions on responsible AI.
 
 <p align="left">
   <a href="mailto:shravani._@outlook.com"><img src="https://img.shields.io/badge/Let's%20Connect-C4B9E3?style=flat" alt="Let's Connect"></a>
-  <a href="https://shravani018.github.io/"><img src="https://img.shields.io/badge/Website-B8C0ED?style=flat" alt="Portfolio"></a>
+  <a href="https://shravani018.github.io/"><img src="https://img.shields.io/badge/Portfolio-B8C0ED?style=flat" alt="Portfolio"></a>
 </p>
